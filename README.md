@@ -21,6 +21,12 @@ final twist names the real threat, the footage reaching the class chat. That
 last detail is specific and modern, which keeps the gag fresh, and nothing in
 the line explains itself after the punchline.
 
+The stakes stay deliberately small and believable. The child does not ask for
+money or threaten the whole North Pole, only one extra present in exchange for
+keeping one piece of footage out of one class chat. That proportion is part of
+the joke: Santa has been outmanoeuvred not by a grand villain but by a kid
+with a camera, a deadline he cannot afford to miss, and a very clear price.
+
 ## How to run
 
 Python 3, standard library only, no network and no dependencies:
@@ -42,8 +48,14 @@ Run locally with an explicit output path, then read the file back:
 
 - Output text matches the line quoted above exactly.
 - Length is 128 characters and 128 bytes, inside the 1 to 140 character gate.
+- The file holds that single line with no trailing newline, so a byte count
+  check should expect 128 rather than 129.
 - The text is valid UTF-8, a single line, and not only white space.
 - `python3 -m py_compile main.py` passes.
+
+These checks cover only the fixed output and that the program compiles. They
+do not measure how the line scores with a judge, and no local run can confirm
+the bounty result.
 
 ## Limits
 
